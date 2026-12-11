@@ -1,0 +1,2 @@
+15 fontes Java (incluindo teste e package-info) formatados pela ação Source > Format do NetBeans. Comparação lexical (desconsiderando espaços, comentários e chaves de blocos): literais, identificadores e operadores preservados. A IDE explicitou chaves de blocos que antes continham uma única instrução.
+Comparação adicional: instruções JVM equivalentes em 18 classes, incluindo classes internas, usando javap -c -p e normalizando apenas índices do constant pool.

@@ -1,0 +1,9 @@
+Revisão final da Atividade 3 - 07/12/2026
+
+1. Perfil Operador: listagem com linha selecionada; Cadastrar habilitado e Excluir selecionado desabilitado. Evidência 09.
+2. Exclusão: episódio temporário ID 2, criado exclusivamente para esta demonstração. Exclusão confirmada pela conta Administrador após autorização do aluno. Evidências 10 a 13: seleção, confirmação, sucesso e tabela atualizada.
+3. Verificação MySQL após a operação: ID 2 ausente e ID 1 (Tecnologia que aproxima pessoas) preservado. Tabela passou de dois para um episódio.
+4. Formatação dos 15 arquivos Java pela ação Source > Format do NetBeans; instruções JVM equivalentes em 18 classes ao comparar antes e depois com o mesmo compilador Java 17.
+5. Recompilação e testes após a formatação: Java 21 com H2 e Java 17 com MySQL, 10 testes em cada execução, zero falhas e zero erros. Registros revisao21.txt e revisao17.txt.
+6. Javadoc regenerada pela ação Generate Javadoc do NetBeans, com doclint e avisos tratados como erro.
+7. Telas mantidas em Swing com gerenciadores de layout, sem dependência de GUI Builder ou arquivos .form.

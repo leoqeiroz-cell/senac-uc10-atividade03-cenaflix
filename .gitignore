@@ -1,0 +1,11 @@
+**/target/
+**/db.properties
+**/nbproject/private/
+*.log
+.env
+.env.*
+!.env.example
+executavel/*.jar
+*.zip
+.DS_Store
+Thumbs.db

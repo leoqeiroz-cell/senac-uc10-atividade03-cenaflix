@@ -1,0 +1,6 @@
+O JAR executável com todas as dependências está disponível nas Releases:
+https://github.com/leoqeiroz-cell/senac-uc10-atividade03-cenaflix/releases
+
+Baixe cenaflix-podcasts-3.0.0.jar para esta pasta ou utilize o pacote ZIP completo da release.
+Na raiz do projeto, configure db.properties e execute iniciar.bat ou:
+java -jar executavel/cenaflix-podcasts-3.0.0.jar db.properties

@@ -1,0 +1,43 @@
+name: Verificação Java
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verificar:
+    name: Java ${{ matrix.java }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        java: ['17', '21']
+    defaults:
+      run:
+        working-directory: CenaflixPodcasts
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-java@v6.3.0
+        with:
+          distribution: temurin
+          java-version: ${{ matrix.java }}
+          cache: maven
+          cache-dependency-path: CenaflixPodcasts/pom.xml
+      - name: Compilar, testar e empacotar
+        run: mvn --batch-mode --no-transfer-progress clean verify
+      - name: Gerar e validar Javadoc
+        run: >-
+          mvn --batch-mode --no-transfer-progress compile
+          org.codehaus.mojo:exec-maven-plugin:3.5.0:exec
+          -Dexec.executable=javadoc
+          "-Dexec.args=-classpath %classpath @javadoc.options"
+      - name: Guardar resultados e executável
+        uses: actions/upload-artifact@v7.0.2
+        with:
+          name: cenaflix-podcasts-java-${{ matrix.java }}
+          path: |
+            CenaflixPodcasts/target/cenaflix-podcasts-3.0.0.jar
+            CenaflixPodcasts/target/surefire-reports/
+            documentacao/javadoc/
+          retention-days: 14

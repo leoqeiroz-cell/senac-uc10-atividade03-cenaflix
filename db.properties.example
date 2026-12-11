@@ -1,0 +1,5 @@
+# Copie para db.properties na pasta usada para iniciar o programa.
+# O usuario MySQL e sua senha sao definidos na instalacao local.
+db.url=jdbc:mysql://127.0.0.1:3306/ATIVIDADE3?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=America/Sao_Paulo
+db.user=cenaflix_podcasts
+db.password=

@@ -1,0 +1,10 @@
+-encoding UTF-8
+-docencoding UTF-8
+-charset UTF-8
+--release 17
+-Xdoclint:all
+-Werror
+-notimestamp
+-d ../documentacao/javadoc
+-sourcepath src/main/java
+-subpackages br.com.cenaflix.podcast

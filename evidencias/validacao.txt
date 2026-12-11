@@ -1,0 +1,15 @@
+Cenaflix Podcasts - UC10 Atividade 3
+Data: 07/12/2026
+
+Java 17 + H2: 10 testes; 0 falhas; 0 erros; 0 ignorados. BUILD SUCCESS.
+Java 21 + H2: 10 testes; 0 falhas; 0 erros; 0 ignorados. BUILD SUCCESS.
+Java 17 + MySQL: 10 testes; 0 falhas; 0 erros; 0 ignorados. BUILD SUCCESS.
+Java 21 + MySQL: 10 testes; 0 falhas; 0 erros; 0 ignorados. BUILD SUCCESS.
+
+Compilação: release 17, -Xlint:all e -Werror.
+Javadoc: -Xdoclint:all e -Werror; geração confirmada pela ação Generate Javadoc do NetBeans 25.
+MySQL: 8.0.46. Bases exclusivas: ATIVIDADE3_JDK17_TESTES e ATIVIDADE3_JDK21_TESTES.
+As contas e os episódios usados para avaliar são dados de demonstração.
+
+Verificação do JAR pela interface: login Administrador e Usuário; cadastro do episódio de demonstração com ID 1; conferência no MySQL de produtor, título, número e duração (2120 segundos); retorno à listagem; pesquisa com resultado e pesquisa sem correspondência; ações de escrita desabilitadas para Usuário. Capturas 01 a 08.
+

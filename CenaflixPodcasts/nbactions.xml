@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<actions>
+    <action>
+        <actionName>run</actionName>
+        <goals>
+            <goal>process-classes</goal>
+            <goal>org.codehaus.mojo:exec-maven-plugin:3.5.0:java</goal>
+        </goals>
+        <properties>
+            <exec.mainClass>br.com.cenaflix.podcast.Main</exec.mainClass>
+        </properties>
+    </action>
+    <action>
+        <actionName>javadoc</actionName>
+        <goals>
+            <goal>compile</goal>
+            <goal>org.codehaus.mojo:exec-maven-plugin:3.5.0:exec</goal>
+        </goals>
+        <properties>
+            <exec.executable>${java.home}/bin/javadoc</exec.executable>
+            <exec.args>-classpath %classpath @javadoc.options</exec.args>
+        </properties>
+    </action>
+</actions>

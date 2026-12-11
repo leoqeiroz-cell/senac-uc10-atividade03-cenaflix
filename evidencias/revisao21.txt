@@ -1,0 +1,5 @@
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 14.28 s -- in br.com.cenaflix.podcast.PodcastTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS
+[INFO] Total time:  25.120 s
+[INFO] Finished at: 2026-12-07T18:37:59-03:00
